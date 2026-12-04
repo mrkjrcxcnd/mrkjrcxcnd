@@ -2431,6 +2431,18 @@
               "contributionCount": 0,
               "color": "#ebedf0",
               "weekday": 3
+            },
+            {
+              "date": "2026-12-03",
+              "contributionCount": 0,
+              "color": "#ebedf0",
+              "weekday": 4
+            },
+            {
+              "date": "2026-12-04",
+              "contributionCount": 0,
+              "color": "#ebedf0",
+              "weekday": 5
             }
           ]
         }
