@@ -17,52 +17,6 @@
         {
           "contributionDays": [
             {
-              "date": "2025-11-30",
-              "contributionCount": 4,
-              "color": "#9be9a8",
-              "weekday": 0
-            },
-            {
-              "date": "2025-12-01",
-              "contributionCount": 8,
-              "color": "#9be9a8",
-              "weekday": 1
-            },
-            {
-              "date": "2025-12-02",
-              "contributionCount": 12,
-              "color": "#40c463",
-              "weekday": 2
-            },
-            {
-              "date": "2025-12-03",
-              "contributionCount": 1,
-              "color": "#9be9a8",
-              "weekday": 3
-            },
-            {
-              "date": "2025-12-04",
-              "contributionCount": 0,
-              "color": "#ebedf0",
-              "weekday": 4
-            },
-            {
-              "date": "2025-12-05",
-              "contributionCount": 0,
-              "color": "#ebedf0",
-              "weekday": 5
-            },
-            {
-              "date": "2025-12-06",
-              "contributionCount": 0,
-              "color": "#ebedf0",
-              "weekday": 6
-            }
-          ]
-        },
-        {
-          "contributionDays": [
-            {
               "date": "2025-12-07",
               "contributionCount": 0,
               "color": "#ebedf0",
@@ -2449,6 +2403,16 @@
               "contributionCount": 0,
               "color": "#ebedf0",
               "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-12-06",
+              "contributionCount": 0,
+              "color": "#ebedf0",
+              "weekday": 0
             }
           ]
         }
